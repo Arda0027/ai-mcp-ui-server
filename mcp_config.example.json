@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ai-mcp-ui": {
+      "command": "node",
+      "args": [
+        "C:/Users/ardad/.gemini/antigravity/scratch/ai-mcp-ui-server/dist/index.js"
+      ]
+    }
+  }
+}

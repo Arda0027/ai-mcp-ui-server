@@ -1,0 +1,27 @@
+{
+  "name": "ai-mcp-ui-server",
+  "version": "1.0.0",
+  "description": "Yapay zeka için hem arka plan araçları (MCP Tools) hem de etkileşimli görsel arayüz panelleri (MCP-UI / MCP Apps) sunan genişletilebilir TypeScript başlangıç sunucusu.",
+  "type": "module",
+  "bin": {
+    "ai-mcp-ui-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:ui": "node build.mjs --ui-only",
+    "dev": "node build.mjs --watch",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http --port 3001",
+    "test": "node test/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2"
+  }
+}
